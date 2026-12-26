@@ -5,7 +5,8 @@ An automated data cleaning and ML pipeline preparation library.
 ## Installation
 
 ```bash
-pip install git+https://github.com/tsh594/datadoctor.git```
+pip install git+https://github.com/tsh594/datadoctor.git
+```
 
 ## Quick Start
 
